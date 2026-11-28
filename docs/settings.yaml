@@ -1,13 +1,13 @@
 unit: "Sugar Land 2nd Ward"
-meeting_cover_img: '10Lepers' # Get alias from lookups/artlinks or from the arlinks web page
+meeting_cover_img: 'Annunc' # Get alias from lookups/artlinks or from the arlinks web page
 #meeting_type: "sacrament" # Auto-calculated. Uncomment for tests or overrides only. Acceptable values: sacrament, testimony, primary, easter, ward, christmas, stake, generalconference
 officers:
-  #- "Presiding": "Bishop Cody Roskelley"
+  - "Presiding": "Bishop Cody Roskelley"
   #- "Presiding": "Elder Robert K. Ellis"
   #- "Presiding": "President Travis Bird"
   #- "Presiding": "President Mike Kennington"
   #- "Presiding": "President Ernie Carrasquillo"
-  - "Presiding": "Brother Schuyler Robinson"
+  #- "Presiding": "Brother Schuyler Robinson"
   #- "Presiding": "Brother Joseph Scott"
   #- "Conducting": "Bishop Cody Roskelley"
   - "Conducting": "Brother Schuyler Robinson"
@@ -16,13 +16,13 @@ officers:
 # Always put a number for the hymns, even if it's just a placeholder. The program sections control whether it appears
 hymns:
   opening:
-      number: 67
+      number: 1010
   sacrament:
-      number: 179
+      number: 191
   intermediate:
-      number: 1001
+      number: 1208
   closing:
-      number: 93
+      number: 205
 meeting_sacrament:
   title: "Sacrament Meeting"
   program:
@@ -36,7 +36,7 @@ meeting_sacrament:
     #  description: "Primary Singers"
 
     - type: "speaker"
-      name: "Kaye Reynolds"
+      name: "Mya Jones"
 
     #- type: custom
     #  title: "Special Music - Hearts to Understatnd"
@@ -45,7 +45,7 @@ meeting_sacrament:
     - type: intermediate_hymn
 
     - type: "speaker"
-      name: "Bill Leavitt"
+      name: "Tim Jones"
     
         
 meeting_testimony:
@@ -203,8 +203,10 @@ calendar:
   #temple_day: # Auto-calculated. Remove or comment this line to hide the next Ward temple day
   #cleaning: # Auto-calculated. Remove or comment this line to hide the building cleaning schedule
   custom: 
-  - title: "Deseret Industries Donations Pods at Lexington"
-    description: "The pod will be available for donations November 16-23."
+   - title: "Ward Christmas Party, Friday, December 2, 6:00 pm"
+     description: "A special visitor wll arrive at 5:30 to greet youngsters."
+  # - title: "Deseret Industries Donations Pods at Lexington"
+  #   description: "The pod will be available for donations November 16-23."
   
 
 
