@@ -1,5 +1,5 @@
 unit: "Sugar Land 2nd Ward"
-meeting_cover_img: 'Annunc' # Get alias from lookups/artlinks or from the arlinks web page
+meeting_cover_img: 'Shepherds' # Get alias from lookups/artlinks or from the arlinks web page
 #meeting_type: "sacrament" # Auto-calculated. Uncomment for tests or overrides only. Acceptable values: sacrament, testimony, primary, easter, ward, christmas, stake, generalconference
 officers:
   - "Presiding": "Bishop Cody Roskelley"
@@ -10,19 +10,19 @@ officers:
   #- "Presiding": "Brother Schuyler Robinson"
   #- "Presiding": "Brother Joseph Scott"
   #- "Conducting": "Bishop Cody Roskelley"
-  - "Conducting": "Brother Schuyler Robinson"
-  #- "Conducting" : "Brother Joseph Scott"
+  #- "Conducting": "Brother Schuyler Robinson"
+  - "Conducting" : "Brother Joseph Scott"
  
 # Always put a number for the hymns, even if it's just a placeholder. The program sections control whether it appears
 hymns:
   opening:
-      number: 1010
+      number: 203
   sacrament:
-      number: 191
+      number: 187
   intermediate:
       number: 1208
   closing:
-      number: 205
+      number: 213
 meeting_sacrament:
   title: "Sacrament Meeting"
   program:
@@ -203,8 +203,8 @@ calendar:
   #temple_day: # Auto-calculated. Remove or comment this line to hide the next Ward temple day
   #cleaning: # Auto-calculated. Remove or comment this line to hide the building cleaning schedule
   custom: 
-   - title: "Ward Christmas Party, Friday, December 2, 6:00 pm"
-     description: "A special visitor wll arrive at 5:30 to greet youngsters."
+   - title: "Stake Christmas Concert, December 13, 6:00 pm"
+     description: "A Program of Sacred Music Celebrating the Savior's Birth"
   # - title: "Deseret Industries Donations Pods at Lexington"
   #   description: "The pod will be available for donations November 16-23."
   
