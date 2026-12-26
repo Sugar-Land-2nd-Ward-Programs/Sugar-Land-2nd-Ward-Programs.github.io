@@ -1,5 +1,5 @@
 unit: "Sugar Land 2nd Ward"
-meeting_cover_img: 'Birth' # Get alias from lookups/artlinks or from the arlinks web page
+meeting_cover_img: 'Simon' # Get alias from lookups/artlinks or from the arlinks web page
 #meeting_type: "sacrament" # Auto-calculated. Uncomment for tests or overrides only. Acceptable values: sacrament, testimony, primary, easter, ward, christmas, stake, generalconference
 officers:
   - "Presiding": "Bishop Cody Roskelley"
@@ -9,20 +9,20 @@ officers:
   #- "Presiding": "President Ernie Carrasquillo"
   #- "Presiding": "Brother Schuyler Robinson"
   #- "Presiding": "Brother Joseph Scott"
-  #- "Conducting": "Bishop Cody Roskelley"
+  - "Conducting": "Bishop Cody Roskelley"
   #- "Conducting": "Brother Schuyler Robinson"
-  - "Conducting" : "Brother Joseph Scott"
+  #- "Conducting" : "Brother Joseph Scott"
  
 # Always put a number for the hymns, even if it's just a placeholder. The program sections control whether it appears
 hymns:
   opening:
-      number: 203
+      number: 209
   sacrament:
-      number: 187
+      number: 180
   intermediate:
-      number: 1208
+      number: 212
   closing:
-      number: 213
+      number: 207
 meeting_sacrament:
   title: "Sacrament Meeting"
   program:
@@ -36,7 +36,10 @@ meeting_sacrament:
     #  description: "Primary Singers"
 
     - type: "speaker"
-      name: "Mya Jones"
+      name: "Becky Powell"
+
+    - type: "speaker"
+      name: "Matt Griffin"
 
     #- type: custom
     #  title: "Special Music - Hearts to Understatnd"
@@ -45,7 +48,7 @@ meeting_sacrament:
     - type: intermediate_hymn
 
     - type: "speaker"
-      name: "Tim Jones"
+      name: "Fay Ocampo"
     
         
 meeting_testimony:
